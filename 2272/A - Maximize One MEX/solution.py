@@ -22,7 +22,7 @@ for _ in range(t):
     if a[x] > a[y]:
       out.append(f"{x + 1} {y + 1}")
     else:
-      out.append("-1")
+      out.append('-1')
  
 print("
 ".join(out))
