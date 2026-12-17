@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 44 | 17 |
+| 45 | 17 |
 
 ---
 
@@ -22,8 +22,8 @@
 - [geometry](#geometry) (1)
 - [greedy](#greedy) (21)
 - [hashing](#hashing) (1)
-- [implementation](#implementation) (7)
-- [math](#math) (21)
+- [implementation](#implementation) (8)
+- [math](#math) (22)
 - [number theory](#number-theory) (3)
 - [schedules](#schedules) (1)
 - [sortings](#sortings) (8)
@@ -137,6 +137,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 2227A | [Koshary](https://codeforces.com/contest/2227/problem/A) | 800 | [Python 3](https://github.com/arpan02-code/Code_force_-practise/blob/HEAD/2227/A%20-%20Koshary/solution.py) |
 | 2250A | [Threshold Movement](https://codeforces.com/contest/2250/problem/A) | 800 | [Python 3](https://github.com/arpan02-code/Code_force_-practise/blob/HEAD/2250/A%20-%20Threshold%20Movement/solution.py) |
 | 2254A | [Riptide](https://codeforces.com/contest/2254/problem/A) | 800 | [Python 3](https://github.com/arpan02-code/Code_force_-practise/blob/HEAD/2254/A%20-%20Riptide/solution.py) |
 | 2260A | [Monocarp's Contest](https://codeforces.com/contest/2260/problem/A) | 800 | [Python 3](https://github.com/arpan02-code/Code_force_-practise/blob/HEAD/2260/A%20-%20Monocarp's%20Contest/solution.py) |
@@ -149,6 +150,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 2227A | [Koshary](https://codeforces.com/contest/2227/problem/A) | 800 | [Python 3](https://github.com/arpan02-code/Code_force_-practise/blob/HEAD/2227/A%20-%20Koshary/solution.py) |
 | 2227C | [Snowfall](https://codeforces.com/contest/2227/problem/C) | 800 | [Python 3](https://github.com/arpan02-code/Code_force_-practise/blob/HEAD/2227/C%20-%20Snowfall/solution.py) |
 | 2229A | [Slimes on a Line](https://codeforces.com/contest/2229/problem/A) | 800 | [Python 3](https://github.com/arpan02-code/Code_force_-practise/blob/HEAD/2229/A%20-%20Slimes%20on%20a%20Line/solution.py) |
 | 2233A | [AI Project Development](https://codeforces.com/contest/2233/problem/A) | 800 | [Python 3](https://github.com/arpan02-code/Code_force_-practise/blob/HEAD/2233/A%20-%20AI%20Project%20Development/solution.py) |
