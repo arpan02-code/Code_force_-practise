@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 45 | 17 |
+| 46 | 17 |
 
 ---
 
@@ -20,10 +20,10 @@
 - [dp](#dp) (3)
 - [games](#games) (5)
 - [geometry](#geometry) (1)
-- [greedy](#greedy) (21)
+- [greedy](#greedy) (22)
 - [hashing](#hashing) (1)
 - [implementation](#implementation) (8)
-- [math](#math) (22)
+- [math](#math) (23)
 - [number theory](#number-theory) (3)
 - [schedules](#schedules) (1)
 - [sortings](#sortings) (8)
@@ -105,6 +105,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 2225A | [A Number Between Two Others](https://codeforces.com/contest/2225/problem/A) | 800 | [Python 3](https://github.com/arpan02-code/Code_force_-practise/blob/HEAD/2225/A%20-%20A%20Number%20Between%20Two%20Others/solution.py) |
 | 2227B | [Party Monster](https://codeforces.com/contest/2227/problem/B) | 800 | [Python 3](https://github.com/arpan02-code/Code_force_-practise/blob/HEAD/2227/B%20-%20Party%20Monster/solution.py) |
 | 2229A | [Slimes on a Line](https://codeforces.com/contest/2229/problem/A) | 800 | [Python 3](https://github.com/arpan02-code/Code_force_-practise/blob/HEAD/2229/A%20-%20Slimes%20on%20a%20Line/solution.py) |
 | 2232A | [Convergence](https://codeforces.com/contest/2232/problem/A) | 800 | [Python 3](https://github.com/arpan02-code/Code_force_-practise/blob/HEAD/2232/A%20-%20Convergence/solution.py) |
@@ -150,6 +151,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 2225A | [A Number Between Two Others](https://codeforces.com/contest/2225/problem/A) | 800 | [Python 3](https://github.com/arpan02-code/Code_force_-practise/blob/HEAD/2225/A%20-%20A%20Number%20Between%20Two%20Others/solution.py) |
 | 2227A | [Koshary](https://codeforces.com/contest/2227/problem/A) | 800 | [Python 3](https://github.com/arpan02-code/Code_force_-practise/blob/HEAD/2227/A%20-%20Koshary/solution.py) |
 | 2227C | [Snowfall](https://codeforces.com/contest/2227/problem/C) | 800 | [Python 3](https://github.com/arpan02-code/Code_force_-practise/blob/HEAD/2227/C%20-%20Snowfall/solution.py) |
 | 2229A | [Slimes on a Line](https://codeforces.com/contest/2229/problem/A) | 800 | [Python 3](https://github.com/arpan02-code/Code_force_-practise/blob/HEAD/2229/A%20-%20Slimes%20on%20a%20Line/solution.py) |
