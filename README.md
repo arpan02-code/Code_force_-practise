@@ -6,14 +6,14 @@
 
 | Total Problems | Topics |
 |---|---|
-| 46 | 17 |
+| 47 | 17 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [binary search](#binary-search) (1)
-- [brute force](#brute-force) (8)
+- [brute force](#brute-force) (9)
 - [constructive algorithms](#constructive-algorithms) (8)
 - [data structures](#data-structures) (2)
 - [dfs and similar](#dfs-and-similar) (1)
@@ -24,7 +24,7 @@
 - [hashing](#hashing) (1)
 - [implementation](#implementation) (8)
 - [math](#math) (23)
-- [number theory](#number-theory) (3)
+- [number theory](#number-theory) (4)
 - [schedules](#schedules) (1)
 - [sortings](#sortings) (8)
 - [strings](#strings) (5)
@@ -50,6 +50,7 @@
 | 2259A | [Moo Language School](https://codeforces.com/contest/2259/problem/A) | 800 | [Python 3](https://github.com/arpan02-code/Code_force_-practise/blob/HEAD/2259/A%20-%20Moo%20Language%20School/solution.py) |
 | 2267B | [Fashionable Array](https://codeforces.com/contest/2267/problem/B) | 800 | [Python 3](https://github.com/arpan02-code/Code_force_-practise/blob/HEAD/2267/B%20-%20Fashionable%20Array/solution.py) |
 | 2272A | [Maximize One MEX](https://codeforces.com/contest/2272/problem/A) | 800 | [Python 3](https://github.com/arpan02-code/Code_force_-practise/blob/HEAD/2272/A%20-%20Maximize%20One%20MEX/solution.py) |
+| 2283B | [Rhythmic String](https://codeforces.com/contest/2283/problem/B) | 800 | [Python 3](https://github.com/arpan02-code/Code_force_-practise/blob/HEAD/2283/B%20-%20Rhythmic%20String/solution.py) |
 
 ### constructive algorithms
 
@@ -182,6 +183,7 @@
 | 2241A | [Divide and Conquer](https://codeforces.com/contest/2241/problem/A) | 800 | [Python 3](https://github.com/arpan02-code/Code_force_-practise/blob/HEAD/2241/A%20-%20Divide%20and%20Conquer/solution.py) |
 | 2247A | [Zero Sum](https://codeforces.com/contest/2247/problem/A) | 800 | [Python 3](https://github.com/arpan02-code/Code_force_-practise/blob/HEAD/2247/A%20-%20Zero%20Sum/solution.py) |
 | 2259B | [Minus Two](https://codeforces.com/contest/2259/problem/B) | 800 | [Python 3](https://github.com/arpan02-code/Code_force_-practise/blob/HEAD/2259/B%20-%20Minus%20Two/solution.py) |
+| 2283B | [Rhythmic String](https://codeforces.com/contest/2283/problem/B) | 800 | [Python 3](https://github.com/arpan02-code/Code_force_-practise/blob/HEAD/2283/B%20-%20Rhythmic%20String/solution.py) |
 
 ### schedules
 
