@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 48 | 17 |
+| 49 | 17 |
 
 ---
 
@@ -14,13 +14,13 @@
 
 - [binary search](#binary-search) (1)
 - [brute force](#brute-force) (9)
-- [constructive algorithms](#constructive-algorithms) (8)
+- [constructive algorithms](#constructive-algorithms) (9)
 - [data structures](#data-structures) (2)
 - [dfs and similar](#dfs-and-similar) (1)
 - [dp](#dp) (3)
 - [games](#games) (5)
 - [geometry](#geometry) (1)
-- [greedy](#greedy) (23)
+- [greedy](#greedy) (24)
 - [hashing](#hashing) (1)
 - [implementation](#implementation) (8)
 - [math](#math) (24)
@@ -63,6 +63,7 @@
 | 2267B | [Fashionable Array](https://codeforces.com/contest/2267/problem/B) | 800 | [Python 3](https://github.com/arpan02-code/Code_force_-practise/blob/HEAD/2267/B%20-%20Fashionable%20Array/solution.py) |
 | 2271A | [Robot Odd Moves](https://codeforces.com/contest/2271/problem/A) | 800 | [Python 3](https://github.com/arpan02-code/Code_force_-practise/blob/HEAD/2271/A%20-%20Robot%20Odd%20Moves/solution.py) |
 | 2272A | [Maximize One MEX](https://codeforces.com/contest/2272/problem/A) | 800 | [Python 3](https://github.com/arpan02-code/Code_force_-practise/blob/HEAD/2272/A%20-%20Maximize%20One%20MEX/solution.py) |
+| 2277B | [Sequence Decreasing](https://codeforces.com/contest/2277/problem/B) | 900 | [Python 3](https://github.com/arpan02-code/Code_force_-practise/blob/HEAD/2277/B%20-%20Sequence%20Decreasing/solution.py) |
 | 2290F | [Value Counters](https://codeforces.com/contest/2290/problem/F) | Unrated | [Python 3](https://github.com/arpan02-code/Code_force_-practise/blob/HEAD/2290/F%20-%20Value%20Counters/solution.py) |
 
 ### data structures
@@ -128,6 +129,7 @@
 | 2269A | [SauSaGe Bank](https://codeforces.com/contest/2269/problem/A) | 800 | [Python 3](https://github.com/arpan02-code/Code_force_-practise/blob/HEAD/2269/A%20-%20SauSaGe%20Bank/solution.py) |
 | 2272A | [Maximize One MEX](https://codeforces.com/contest/2272/problem/A) | 800 | [Python 3](https://github.com/arpan02-code/Code_force_-practise/blob/HEAD/2272/A%20-%20Maximize%20One%20MEX/solution.py) |
 | 2276A | [Perfect Sandwiches](https://codeforces.com/contest/2276/problem/A) | 800 | [Python 3](https://github.com/arpan02-code/Code_force_-practise/blob/HEAD/2276/A%20-%20Perfect%20Sandwiches/solution.py) |
+| 2277B | [Sequence Decreasing](https://codeforces.com/contest/2277/problem/B) | 900 | [Python 3](https://github.com/arpan02-code/Code_force_-practise/blob/HEAD/2277/B%20-%20Sequence%20Decreasing/solution.py) |
 | 2283A | [Numbers on the Board](https://codeforces.com/contest/2283/problem/A) | 800 | [Python 3](https://github.com/arpan02-code/Code_force_-practise/blob/HEAD/2283/A%20-%20Numbers%20on%20the%20Board/solution.py) |
 
 ### hashing
