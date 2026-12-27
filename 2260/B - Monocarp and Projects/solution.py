@@ -1,12 +1,12 @@
 import sys
- 
+ 
 def solve():
     data = sys.stdin.read().split()
-    t = int(data[0])
+    T = int(data[0])
     idx = 1
     out = []
     
-    for _ in range(t):
+    for _ in range(T):
         x = int(data[idx])
         y = int(data[idx + 1])
         k = int(data[idx + 2])
@@ -17,7 +17,6 @@ def solve():
             out.append("0")
             continue
         
-        # Loop only while a <= d (since d % a == d when a > d)
         limit = min(x + k - 1, d)
         ans = 0
         count = 0
@@ -34,6 +33,6 @@ def solve():
     sys.stdout.write("
 ".join(out) + "
 ")
- 
+ 
 if __name__ == "__main__":
     solve()
